@@ -290,7 +290,7 @@ aside.drawer.on{transform:none;visibility:visible;transition-delay:0s}
         <p>Every order is packed by hand and confirmed with you personally, so you always know what is coming and when.</p>
       </div>
       <aside class="contact" id="contact" aria-label="Contact">
-        <h3>Chat on Whatsapp</h3>
+        <h3>Talk to Bethel</h3>
         <ul>
           <li><svg class="ico wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><div><span class="lbl">WhatsApp</span><a data-wa data-phone href="#" target="_blank" rel="noopener"></a></div></li>
           <li><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><span class="lbl">Email</span><a data-email href="#"></a></div></li>
@@ -383,6 +383,19 @@ const SHOP = {
 /* Products. Prices are sample prices in PGK: change them to yours.
    To use a real photo, add  img:"photos/rose-petal.jpg"  to a product. */
 const PRODUCTS = [
+  {
+  id:"rose",
+  name:"Rose-Petal",
+  group:"her",
+  price:25,
+  size:"10 ml",
+  notes:"Rose, peony, white musk. Soft and romantic.",
+  img:"WhatsApp Image 2026-12-16 at 07.21.06.jpeg",
+  color:"#e5658a",
+  shape:"round",
+  tag:"Best seller",
+  hot:true
+},
   {id:"rose",    name:"Rose Petal",       group:"her",     price:25, size:"10 ml", notes:"Rose, peony, white musk. Soft and romantic.",           color:"#e5658a", shape:"round",  tag:"Best seller", hot:true},
   {id:"vanilla", name:"Vanilla Dream",    group:"her",     price:25, size:"10 ml", notes:"Warm vanilla, caramel, tonka bean. Sweet and cosy.",     color:"#e0a45c", shape:"square"},
   {id:"frangi",  name:"Frangipani Bloom", group:"her",     price:28, size:"10 ml", notes:"Frangipani, coconut milk, sandalwood. Island flowers.",  color:"#f0a98d", shape:"round"},
@@ -391,6 +404,19 @@ const PRODUCTS = [
   {id:"coconut", name:"Coconut Island",   group:"unisex",  price:25, size:"10 ml", notes:"Coconut, lime, vanilla. Like a beach afternoon.",        color:"#6fd0b2", shape:"round"},
   {id:"citrus",  name:"Citrus Sparkle",   group:"unisex",  price:22, size:"10 ml", notes:"Mandarin, grapefruit, mint. Bright for hot days.",       color:"#f2b632", shape:"tall"},
   {id:"musk",    name:"Velvet Musk",      group:"unisex",  price:30, size:"10 ml", notes:"Musk, cedar, iris. Smooth, close to the skin.",          color:"#8e6bbf", shape:"square"},
+  {
+  id:"rose",
+  name:"Rose-Petal",
+  group:"her",
+  price:25,
+  size:"10 ml",
+  notes:"Rose, peony, white musk. Soft and romantic.",
+  img:"WhatsApp Image 2026-12-16 at 07.21.07 (1).jpeg",
+  color:"#e5658a",
+  shape:"round",
+  tag:"Best seller",
+  hot:true
+},
   {id:"trio",    name:"Trio Gift Set",    group:"gift",    price:65, size:"3 x 10 ml", notes:"Any three minis in a gift box. Tell us your picks on WhatsApp.", color:"#d6336c", shape:"round", tag:"Gift", hot:true}
 ];
 const FILTERS = [["all","All"],["her","For her"],["him","For him"],["unisex","Unisex"],["gift","Gift sets"]];
@@ -593,3 +619,4 @@ renderChips(); renderGrid(); renderCart();
 </script>
 </body>
 </html>
+
